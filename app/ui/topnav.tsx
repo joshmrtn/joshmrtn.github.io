@@ -21,9 +21,10 @@ export default function TopNav() {
             key={link.name}
             href={link.href}
             className={clsx(
-              'mx-2 flex h-10 items-center rounded-md px-2 py-3 text-sm font-medium transition-colors duration-500 ease-in-out hover:bg-teal-500 hover:text-gray-50',
+              'mx-2 flex h-10 items-center rounded-md rounded-b-none px-2 py-3 text-sm transition-colors duration-500 ease-in-out',
               {
-                'bg-emerald-500 text-white': pathname === link.href,
+                'rounded-b-none border-b-2 border-primary-emphasis text-primary-emphasis':
+                  pathname === link.href,
               }
             )}
           >
