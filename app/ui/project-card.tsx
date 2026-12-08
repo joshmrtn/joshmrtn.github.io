@@ -1,6 +1,7 @@
 import { Project } from '@/lib/projects';
 import OptimizedImage from '@/app/ui/optimized-image';
 import Link from 'next/link';
+import PillButton from '@/app/ui/pill-button';
 
 export default function ProjectCard({ project }: { project: Project }) {
   const cardTitle = (
@@ -53,16 +54,5 @@ export default function ProjectCard({ project }: { project: Project }) {
         </div>
       ) : null}
     </article>
-  );
-}
-
-function PillButton({ href, text }: { href: string; text: string }) {
-  return (
-    <a
-      className="mx-auto flex w-[15ch] flex-col justify-evenly rounded-full bg-sprout-emphasis px-5 py-3 text-center font-bold text-nowrap shadow-2xs inset-shadow-2xs shadow-shadow inset-shadow-highlight-sprout transition-colors duration-300 hover:bg-sprout-muted hover:text-sprout-emphasis"
-      href={href}
-    >
-      {text}
-    </a>
   );
 }
