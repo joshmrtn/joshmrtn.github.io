@@ -5,8 +5,7 @@ export default async function Page() {
   const projects = await getAllProjects();
 
   return (
-    <main className="m-2 flex grow flex-col gap-5">
-      <h1 className="mb-4 text-xl">Projects</h1>
+    <main className="mx-auto flex grow flex-col gap-6">
       <ProjectCards
         title="Featured Projects"
         projects={projects.filter((project) => project.featured)}
