@@ -1,5 +1,10 @@
 {
-  "plugins": ["prettier-plugin-tailwindcss"],
+  "plugins": [
+    "prettier-plugin-tailwindcss",
+    "prettier-plugin-classnames",
+    "prettier-plugin-merge"
+  ],
+  "customFunctions": ["cn", "clsx"],
   "tailwindStylesheet": "./app/globals.css",
   "tailwindFunctions": ["clsx"],
   "semi": true,
@@ -9,7 +14,10 @@
   "overrides": [
     {
       "files": ["*.md", "*.mdx"],
-      "options": { "proseWrap": "always", "printWidth": 80 }
+      "options": {
+        "proseWrap": "always",
+        "printWidth": 80
+      }
     }
   ]
 }
