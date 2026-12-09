@@ -61,8 +61,10 @@ export default async function Page({ params }: PageProps) {
           ) : null}
         </div>
       </header>
-      <article className="mx-auto max-w-prose">
-        <MDXContent />
+      <article className="surface color-foreground mx-auto rounded bg-background px-2 py-3 shadow-xl inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-9">
+        <div className="max-w-prose">
+          <MDXContent />
+        </div>
       </article>
     </main>
   );
