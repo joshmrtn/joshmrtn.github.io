@@ -4,7 +4,10 @@ export default function Page() {
       <h1 className="mb-4 text-xl">Contact Me</h1>
       <div className="flex flex-col gap-1">
         <p>Drop me a line and get in touch!</p>
-        <div className="relative rounded border border-red-400 bg-red-100 px-4 py-3 text-red-700">
+        <div
+          className="relative rounded border border-red-400 bg-red-100 px-4 py-3
+            text-red-700"
+        >
           <strong className="font-bold">Note:</strong>
           <p className="block">
             This form isn't wired up to anything just yet! This site is under
@@ -13,7 +16,9 @@ export default function Page() {
         </div>
         <form
           action=""
-          className="flex flex-col gap-3 rounded border border-gray-400 px-1 py-3 shadow-md inset-shadow-sm shadow-gray-500 inset-shadow-indigo-500"
+          className="flex flex-col gap-3 rounded border border-gray-400 px-1
+            py-3 shadow-md inset-shadow-sm shadow-gray-500
+            inset-shadow-indigo-500"
         >
           <h2>Lets get in touch</h2>
           <div className="flex flex-col gap-1">
@@ -46,7 +51,8 @@ export default function Page() {
           </div>
           <button
             type="submit"
-            className="rounded bg-blue-500 px-4 py-2 font-bold text-white hover:bg-blue-700"
+            className="rounded bg-blue-500 px-4 py-2 font-bold text-white
+              hover:bg-blue-700"
           >
             Send Message
           </button>

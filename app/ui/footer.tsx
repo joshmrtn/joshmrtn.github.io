@@ -19,7 +19,10 @@ export default function Footer() {
   const pathname = usePathname();
 
   return (
-    <footer className="mt-10 flex flex-col gap-5 border-t border-border px-5 py-10 pt-15 sm:mt-20">
+    <footer
+      className="mt-10 flex flex-col gap-5 border-t border-border px-5 py-10
+        pt-15 sm:mt-20"
+    >
       <Link
         href="/"
         onClick={(e) => {
@@ -28,7 +31,8 @@ export default function Footer() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }
         }}
-        className="mb-5 text-xl font-bold text-sprout-emphasis transition-all duration-200 hover:text-primary-emphasis"
+        className="mb-5 text-xl font-bold text-sprout-emphasis transition-all
+          duration-200 hover:text-primary-emphasis"
       >
         Josh Martin
       </Link>
@@ -49,7 +53,9 @@ export default function Footer() {
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }
                 }}
-                className="px-1 py-1 text-lg tracking-tight text-fg-neutral transition-all duration-300 hover:text-foreground hover:text-shadow-2xs hover:text-shadow-neutral-emphasis/30"
+                className="px-1 py-1 text-lg tracking-tight text-fg-neutral
+                  transition-all duration-300 hover:text-foreground
+                  hover:text-shadow-2xs hover:text-shadow-neutral-emphasis/30"
               >
                 {link.name}
               </Link>
@@ -58,7 +64,8 @@ export default function Footer() {
         </div>
         <div
           aria-hidden="true"
-          className="h-px w-full bg-border-muted md:h-auto md:w-px md:self-stretch"
+          className="h-px w-full bg-border-muted md:h-auto md:w-px
+            md:self-stretch"
         ></div>
         <div className="mt-1 flex flex-row gap-3 md:flex-col">
           {externalLinks.map((link) => {
@@ -66,7 +73,9 @@ export default function Footer() {
               <a
                 key={link.name}
                 href={link.href}
-                className="px-1 py-1 text-lg tracking-tight text-fg-neutral transition-all duration-300 hover:text-foreground hover:text-shadow-2xs hover:text-shadow-neutral-emphasis/30"
+                className="px-1 py-1 text-lg tracking-tight text-fg-neutral
+                  transition-all duration-300 hover:text-foreground
+                  hover:text-shadow-2xs hover:text-shadow-neutral-emphasis/30"
               >
                 {link.name}
               </a>

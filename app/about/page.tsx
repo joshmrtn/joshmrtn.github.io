@@ -4,8 +4,15 @@ import selfPortrait from './self-portrait.jpg';
 
 export default function Page() {
   return (
-    <main className="mx-auto my-2 flex max-w-6xl grow flex-col gap-2 bg-background text-foreground sm:gap-8">
-      <div className="surface grid grid-cols-1 gap-2 bg-background py-2 text-foreground shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:grid-cols-2 sm:rounded sm:py-8">
+    <main
+      className="mx-auto my-2 flex max-w-6xl grow flex-col gap-2 bg-background
+        text-foreground sm:gap-8"
+    >
+      <div
+        className="surface grid grid-cols-1 gap-2 bg-background py-2
+          text-foreground shadow-md inset-shadow-sm shadow-shadow
+          inset-shadow-highlight sm:grid-cols-2 sm:rounded sm:py-8"
+      >
         {/* About banner (Hero) area: Greeting, elevator pitch, and portrait. */}
         <div className="flex flex-col gap-2 px-2 py-1 sm:px-4">
           <h1 className="mb-5 pt-5 text-6xl tracking-tighter">Hi, I'm Josh</h1>
@@ -14,30 +21,47 @@ export default function Page() {
             development work.
           </p>
           <Link
-            className="group mr-auto px-2 py-2 text-xl text-sprout-emphasis text-shadow-shadow text-shadow-sm sm:py-5"
+            className="group mr-auto px-2 py-2 text-xl text-sprout-emphasis
+              text-shadow-shadow text-shadow-sm sm:py-5"
             href="/contact"
           >
             Lets get in touch{' '}
-            <span className="inline-block translate-x-1 transition-transform duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)] group-hover:translate-x-2 group-hover:scale-x-110 group-hover:scale-y-90">
+            <span
+              className="inline-block translate-x-1 transition-transform
+                duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)]
+                group-hover:translate-x-2 group-hover:scale-x-110
+                group-hover:scale-y-90"
+            >
               ➜
             </span>
             <div
               aria-hidden="true"
-              className="my-1 h-px w-px bg-border opacity-0 transition-[transform,width,opacity] duration-500 group-hover:w-full group-hover:translate-x-2 group-hover:scale-x-110 group-hover:opacity-100"
+              className="my-1 h-px w-px bg-border opacity-0
+                transition-[transform,width,opacity] duration-500
+                group-hover:w-full group-hover:translate-x-2
+                group-hover:scale-x-110 group-hover:opacity-100"
             ></div>
           </Link>
         </div>
         <OptimizedImage
-          className="mask-t-from-75% mask-t-to-90% sm:mask-t-from-100% sm:mask-t-to-100% sm:mask-l-from-70% sm:mask-l-to-90%"
+          className="mask-t-from-75% mask-t-to-90% sm:mask-t-from-100%
+            sm:mask-t-to-100% sm:mask-l-from-70% sm:mask-l-to-90%"
           src={selfPortrait}
           alt="Josh Martin, smiling"
         />
       </div>
       {/* Short version of how I went from customer service -> operations -> manufacturing -> CS -> Now*/}
       {/* TODO: replace the placeholder text */}
-      <div className="surface-raised mx-1 flex flex-col gap-1 rounded bg-background px-2 py-3 text-base/8 text-foreground shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:mx-2 sm:px-8 sm:py-10">
+      <div
+        className="surface-raised mx-1 flex flex-col gap-1 rounded bg-background
+          px-2 py-3 text-base/8 text-foreground shadow-md inset-shadow-sm
+          shadow-shadow inset-shadow-highlight sm:mx-2 sm:px-8 sm:py-10"
+      >
         <div className="mx-auto flex max-w-prose flex-col gap-4">
-          <p className="first-letter:float-left first-letter:mr-2 first-letter:text-7xl first-letter:[initial-letter:3]">
+          <p
+            className="first-letter:float-left first-letter:mr-2
+              first-letter:text-7xl first-letter:[initial-letter:3]"
+          >
             My story starts with lorem ipsum dolor sit, amet consectetur
             adipisicing elit. Eligendi, suscipit dolores. Eum hic commodi, alias
             ea, ad dicta neque at, vel laudantium sunt animi natus iste! Ab,
@@ -56,7 +80,11 @@ export default function Page() {
         </div>
       </div>
       {/* How I work */}
-      <div className="surface rounded bg-background px-2 py-4 text-foreground shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-8 sm:py-10">
+      <div
+        className="surface rounded bg-background px-2 py-4 text-foreground
+          shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-8
+          sm:py-10"
+      >
         <div className="mx-auto max-w-prose">
           <h2 className="mb-4 text-2xl">How I work</h2>
           <div className="flex flex-col gap-4 text-base/8">
@@ -119,9 +147,18 @@ export default function Page() {
         </FunFactCard>
       </FunFactGrid>
       {/* Add another contact link at the end that can't be missed */}
-      <div className="surface w-100% flex bg-background p-3 text-foreground shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:p-10">
+      <div
+        className="surface w-100% flex bg-background p-3 text-foreground
+          shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight
+          sm:p-10"
+      >
         <Link
-          className="surface-raised group mx-auto flex flex-col gap-5 rounded-md bg-background px-5 py-3 text-3xl shadow-md inset-shadow-xs shadow-shadow inset-shadow-highlight transition duration-2000 ease-in-out text-shadow-shadow text-shadow-sm hover:bg-neutral-emphasis hover:shadow-2xl hover:inset-shadow-sm sm:rounded-xl sm:px-10 sm:py-6"
+          className="surface-raised group mx-auto flex flex-col gap-5 rounded-md
+            bg-background px-5 py-3 text-3xl shadow-md inset-shadow-xs
+            shadow-shadow inset-shadow-highlight transition duration-2000
+            ease-in-out text-shadow-shadow text-shadow-sm
+            hover:bg-neutral-emphasis hover:shadow-2xl hover:inset-shadow-sm
+            sm:rounded-xl sm:px-10 sm:py-6"
           href="/contact"
         >
           <h2 className="text-5xl tracking-tight text-foreground">
@@ -129,12 +166,20 @@ export default function Page() {
           </h2>
           <div className="mr-auto text-sprout-emphasis">
             Contact Me{' '}
-            <span className="inline-block translate-x-1 transition-transform duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)] group-hover:translate-x-2 group-hover:scale-x-110 group-hover:scale-y-90">
+            <span
+              className="inline-block translate-x-1 transition-transform
+                duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)]
+                group-hover:translate-x-2 group-hover:scale-x-110
+                group-hover:scale-y-90"
+            >
               ➜
             </span>
             <div
               aria-hidden="true"
-              className="my-1 h-px w-px bg-border opacity-0 transition-[transform,width,opacity] duration-500 group-hover:w-full group-hover:translate-x-2 group-hover:scale-x-110 group-hover:opacity-100"
+              className="my-1 h-px w-px bg-border opacity-0
+                transition-[transform,width,opacity] duration-500
+                group-hover:w-full group-hover:translate-x-2
+                group-hover:scale-x-110 group-hover:opacity-100"
             ></div>
           </div>
         </Link>
@@ -151,7 +196,11 @@ function FunFactCard({
   children: React.ReactNode;
 }) {
   return (
-    <article className="surface-raised color-foreground aspect-video rounded bg-background p-2 shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:aspect-square sm:rounded-lg sm:p-6">
+    <article
+      className="surface-raised color-foreground aspect-video rounded
+        bg-background p-2 shadow-md inset-shadow-sm shadow-shadow
+        inset-shadow-highlight sm:aspect-square sm:rounded-lg sm:p-6"
+    >
       <h3 className="mb-6 text-3xl tracking-tight">{title}</h3>
       <div className="text-balanc flex flex-col gap-2 text-xl/8">
         {children}
@@ -168,11 +217,17 @@ function FunFactGrid({
   children: React.ReactNode;
 }) {
   return (
-    <div className="surface rounded bg-background px-2 py-5 text-foreground shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-5">
+    <div
+      className="surface rounded bg-background px-2 py-5 text-foreground
+        shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-5"
+    >
       {title ? (
         <h2 className="mx-1 mt-2 mb-5 text-4xl tracking-tight">{title}</h2>
       ) : null}
-      <div className="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-3 sm:gap-6">
+      <div
+        className="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-3
+          sm:gap-6"
+      >
         {children}
       </div>
     </div>

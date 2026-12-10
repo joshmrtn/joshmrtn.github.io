@@ -17,7 +17,10 @@ export default function IconName() {
 
   const pathname = usePathname();
   return (
-    <div className="col-span-1 flex flex-col justify-end-safe text-2xl tracking-tight">
+    <div
+      className="col-span-1 flex flex-col justify-end-safe text-2xl
+        tracking-tight"
+    >
       <Link
         href="/"
         onClick={(e) => {

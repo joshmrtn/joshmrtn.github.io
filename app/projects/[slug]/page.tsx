@@ -42,7 +42,10 @@ export default async function Page({ params }: PageProps) {
   return (
     <main className="m-2 flex grow flex-col gap-5">
       <header className="mx-auto max-w-2xl">
-        <h1 className="mb-4 flex flex-col gap-2 text-center leading-tight text-balance">
+        <h1
+          className="mb-4 flex flex-col gap-2 text-center leading-tight
+            text-balance"
+        >
           <span className="mb-2 text-5xl font-bold tracking-tight">
             {project.title}
           </span>
@@ -52,7 +55,10 @@ export default async function Page({ params }: PageProps) {
             </span>
           ) : null}
         </h1>
-        <div className="mx-auto flex max-w-xl flex-row flex-wrap justify-between gap-4">
+        <div
+          className="mx-auto flex max-w-xl flex-row flex-wrap justify-between
+            gap-4"
+        >
           {project.liveUrl ? (
             <PillButton href={project.liveUrl} text="Live Demo" />
           ) : null}
@@ -61,7 +67,11 @@ export default async function Page({ params }: PageProps) {
           ) : null}
         </div>
       </header>
-      <article className="surface color-foreground mx-auto rounded bg-background px-2 py-3 shadow-xl inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-9">
+      <article
+        className="surface color-foreground mx-auto rounded bg-background px-2
+          py-3 shadow-xl inset-shadow-sm shadow-shadow inset-shadow-highlight
+          sm:px-9"
+      >
         <div className="max-w-prose">
           <MDXContent />
         </div>

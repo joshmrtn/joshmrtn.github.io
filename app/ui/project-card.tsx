@@ -12,7 +12,11 @@ export default function ProjectCard({ project }: { project: Project }) {
   ) : null;
 
   return (
-    <article className="surface-raised flex h-full w-full flex-col gap-6 rounded bg-background px-3 py-5 shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight sm:px-6 sm:py-9">
+    <article
+      className="surface-raised flex h-full w-full flex-col gap-6 rounded
+        bg-background px-3 py-5 shadow-md inset-shadow-sm shadow-shadow
+        inset-shadow-highlight sm:px-6 sm:py-9"
+    >
       {/* Conditionally wrap title and image with Link if the slug is provided */}
       {project.slug ? (
         <Link href={`/projects/${project.slug}`}>{cardTitle}</Link>
@@ -30,21 +34,33 @@ export default function ProjectCard({ project }: { project: Project }) {
 
       {project.slug ? (
         <Link
-          className="group mr-auto px-2 py-2 text-xl font-bold text-foreground text-shadow-shadow text-shadow-sm sm:py-5"
+          className="group mr-auto px-2 py-2 text-xl font-bold text-foreground
+            text-shadow-shadow text-shadow-sm sm:py-5"
           href={`/projects/${project.slug}`}
         >
           Read More{' '}
-          <span className="inline-block translate-x-1 transition-transform duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)] group-hover:translate-x-2 group-hover:scale-x-110 group-hover:scale-y-90">
+          <span
+            className="inline-block translate-x-1 transition-transform
+              duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)]
+              group-hover:translate-x-2 group-hover:scale-x-110
+              group-hover:scale-y-90"
+          >
             ➜
           </span>
           <div
             aria-hidden="true"
-            className="my-1 h-px w-px bg-border opacity-0 transition-[transform,width,opacity] duration-500 group-hover:w-full group-hover:translate-x-2 group-hover:scale-x-110 group-hover:opacity-100"
+            className="my-1 h-px w-px bg-border opacity-0
+              transition-[transform,width,opacity] duration-500
+              group-hover:w-full group-hover:translate-x-2
+              group-hover:scale-x-110 group-hover:opacity-100"
           ></div>
         </Link>
       ) : null}
       {project.liveUrl || project.repoUrl ? (
-        <div className="cols-auto grid items-center justify-evenly justify-items-center-safe gap-7">
+        <div
+          className="cols-auto grid items-center justify-evenly
+            justify-items-center-safe gap-7"
+        >
           {project.liveUrl ? (
             <PillButton href={project.liveUrl} text="Live Demo"></PillButton>
           ) : null}

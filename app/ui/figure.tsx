@@ -23,7 +23,8 @@ export function Figure({
       />
       {caption && (
         <figcaption
-          className={`mt2.5 text-center text-sm text-balance text-foreground ${captionClassName}`}
+          className={`mt2.5 text-center text-sm text-balance text-foreground
+          ${captionClassName}`}
         >
           {caption}
         </figcaption>

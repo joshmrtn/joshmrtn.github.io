@@ -41,7 +41,11 @@ export default function TopNav() {
   }, [open]);
 
   return (
-    <header className="mx-5 my-1 grid max-w-3xl grid-cols-[1fr_2rem_2rem] flex-row items-baseline justify-end-safe gap-2 self-stretch px-2 py-3 sm:mx-auto sm:grid-cols-4 sm:gap-15 sm:px-5">
+    <header
+      className="mx-5 my-1 grid max-w-3xl grid-cols-[1fr_2rem_2rem] flex-row
+        items-baseline justify-end-safe gap-2 self-stretch px-2 py-3 sm:mx-auto
+        sm:grid-cols-4 sm:gap-15 sm:px-5"
+    >
       <IconName />
       <div className="col-span-1 self-center justify-self-end sm:hidden">
         <ThemeChanger />
@@ -59,16 +63,25 @@ export default function TopNav() {
             aria-hidden="true"
             className="h-px self-stretch bg-border-muted sm:opacity-0"
           ></div>
-          <ul className="mr-auto ml-2 flex flex-col sm:mx-auto sm:flex-row sm:justify-around sm:gap-1 sm:align-bottom">
+          <ul
+            className="mr-auto ml-2 flex flex-col sm:mx-auto sm:flex-row
+              sm:justify-around sm:gap-1 sm:align-bottom"
+          >
             {links.map((link) => {
               return (
                 <li key={link.name} className="inline-block">
                   <Link
                     href={link.href}
                     className={clsx(
-                      'mx-2 flex h-10 items-end-safe rounded-md rounded-b-none px-2 align-middle text-lg transition-colors duration-500 ease-in-out sm:text-sm',
+                      `mx-2 flex h-10 items-end-safe rounded-md rounded-b-none
+                      px-2 align-middle text-lg transition-colors duration-500
+                      ease-in-out sm:text-sm`,
                       pathname === link.href
-                        ? 'text-primary-emphasis underline decoration-primary-emphasis decoration-solid decoration-2 underline-offset-8 sm:rounded-b-none sm:border-b-2 sm:border-primary-emphasis sm:no-underline'
+                        ? `text-primary-emphasis underline
+                          decoration-primary-emphasis decoration-solid
+                          decoration-2 underline-offset-8 sm:rounded-b-none
+                          sm:border-b-2 sm:border-primary-emphasis
+                          sm:no-underline`
                         : 'hover:text-sprout-emphasis'
                     )}
                     onClick={() => setOpen(false)}
@@ -94,7 +107,8 @@ function HamburgerMenuToggler({ toggle }: { toggle: () => void }) {
   return (
     <button
       type="button"
-      className="h-5 w-5 justify-center text-center text-3xl text-foreground focus:shadow sm:hidden"
+      className="h-5 w-5 justify-center text-center text-3xl text-foreground
+        focus:shadow sm:hidden"
       onClick={toggle}
       aria-expanded={false}
       aria-label="Menu"
@@ -115,10 +129,12 @@ function HamburgerMenuCollapse({
   return (
     <div
       className={clsx(
-        'grid transition-[grid-template-rows,opacity] duration-200 ease-in-out sm:grid-rows-[1fr] sm:opacity-100 sm:transition-none',
+        `grid transition-[grid-template-rows,opacity] duration-200 ease-in-out
+        sm:grid-rows-[1fr] sm:opacity-100 sm:transition-none`,
         open
           ? 'grid-rows-[1fr] opacity-100'
-          : 'pointer-events-none grid-rows-[0fr] opacity-0 sm:pointer-events-auto'
+          : `pointer-events-none grid-rows-[0fr] opacity-0
+            sm:pointer-events-auto`
       )}
     >
       <div className="min-h-0 overflow-hidden sm:overflow-visible">
