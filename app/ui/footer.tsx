@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import ThemeChanger from '@/app/ui/theme-changer';
+import IconName from '@/app/ui/icon-name';
 
 export default function Footer() {
   const internalLinks = [
@@ -23,19 +25,7 @@ export default function Footer() {
       className="mt-10 flex flex-col gap-5 border-t border-border px-5 py-10
         pt-15 sm:mt-20"
     >
-      <Link
-        href="/"
-        onClick={(e) => {
-          if (pathname === '/') {
-            e.preventDefault();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
-        }}
-        className="mb-5 text-xl font-bold text-sprout-emphasis transition-all
-          duration-200 hover:text-primary-emphasis"
-      >
-        Josh Martin
-      </Link>
+      <IconName></IconName>
       <div
         aria-hidden="true"
         className="h-px self-stretch bg-border-muted"
@@ -81,6 +71,14 @@ export default function Footer() {
               </a>
             );
           })}
+        </div>
+        <div
+          aria-hidden="true"
+          className="h-px w-full bg-border-muted md:h-auto md:w-px
+            md:self-stretch"
+        ></div>
+        <div className="px-1 py-2">
+          <ThemeChanger></ThemeChanger>
         </div>
       </div>
       <p className="mt-5 text-xs text-fg-neutral">
