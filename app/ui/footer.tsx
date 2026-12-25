@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import ThemeChanger from '@/app/ui/theme-changer';
 import IconName from '@/app/ui/icon-name';
+import { LINKEDIN_URL } from '@/lib/links';
 
 export default function Footer() {
   const internalLinks = [
@@ -13,10 +14,7 @@ export default function Footer() {
   ];
   const externalLinks = [
     { name: 'GitHub', href: 'https://github.com/joshmrtn' },
-    {
-      name: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/josh-martin-817a282b7',
-    },
+    { name: 'LinkedIn', href: LINKEDIN_URL },
   ];
   const pathname = usePathname();
 
