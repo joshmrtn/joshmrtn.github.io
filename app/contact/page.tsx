@@ -10,52 +10,56 @@ export default function Page() {
         >
           <strong className="font-bold">Note:</strong>
           <p className="block">
-            This form isn't wired up to anything just yet! This site is under
-            construction.
+            The contact form isn't working yet, so it's turned off for now. This
+            site is under construction.
           </p>
         </div>
         <form
-          action=""
+          method="post"
           className="flex flex-col gap-3 rounded border border-gray-400 px-1
             py-3 shadow-md inset-shadow-sm shadow-gray-500
             inset-shadow-indigo-500"
         >
           <h2>Lets get in touch</h2>
-          <div className="flex flex-col gap-1">
-            <label htmlFor="yourName">Name</label>
-            <input
-              type="text"
-              name="yourName"
-              id="yourName"
-              placeholder="e.g., Josh Martin"
-              className="border shadow"
-            />
-          </div>
-          <div className="flex flex-col gap-1">
-            <label htmlFor="yourEmail">Email</label>
-            <input
-              type="email"
-              name="yourEmail"
-              id="yourEmail"
-              placeholder="e.g., coolemail@example.com"
-              className="border border-gray-500"
-            />
-          </div>
-          <div className="flex flex-col gap-1">
-            <label htmlFor="message">Message</label>
-            <textarea
-              name="message"
-              id="message"
-              className="border border-gray-500"
-            ></textarea>
-          </div>
-          <button
-            type="submit"
-            className="rounded bg-blue-500 px-4 py-2 font-bold text-white
-              hover:bg-blue-700"
-          >
-            Send Message
-          </button>
+          {/* Disabled until the form has somewhere to send to. */}
+          <fieldset disabled className="flex flex-col gap-3">
+            <div className="flex flex-col gap-1">
+              <label htmlFor="yourName">Name</label>
+              <input
+                type="text"
+                name="yourName"
+                id="yourName"
+                placeholder="e.g., Josh Martin"
+                className="border shadow"
+              />
+            </div>
+            <div className="flex flex-col gap-1">
+              <label htmlFor="yourEmail">Email</label>
+              <input
+                type="email"
+                name="yourEmail"
+                id="yourEmail"
+                placeholder="e.g., coolemail@example.com"
+                className="border border-gray-500"
+              />
+            </div>
+            <div className="flex flex-col gap-1">
+              <label htmlFor="message">Message</label>
+              <textarea
+                name="message"
+                id="message"
+                className="border border-gray-500"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              className="rounded bg-blue-500 px-4 py-2 font-bold text-white
+                hover:bg-blue-700 disabled:cursor-not-allowed
+                disabled:opacity-50"
+            >
+              Send Message
+            </button>
+          </fieldset>
         </form>
       </div>
     </main>
