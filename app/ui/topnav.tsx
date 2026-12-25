@@ -51,7 +51,7 @@ export default function TopNav() {
         <ThemeChanger />
       </div>
       <div className="col-span-1 self-center justify-self-end sm:hidden">
-        <HamburgerMenuToggler toggle={toggle} />
+        <HamburgerMenuToggler open={open} toggle={toggle} />
       </div>
 
       <nav
@@ -103,14 +103,20 @@ export default function TopNav() {
 }
 
 /** The button allowing the user to toggle the open state of the menu */
-function HamburgerMenuToggler({ toggle }: { toggle: () => void }) {
+function HamburgerMenuToggler({
+  open,
+  toggle,
+}: {
+  open: boolean;
+  toggle: () => void;
+}) {
   return (
     <button
       type="button"
       className="h-5 w-5 justify-center text-center text-3xl text-foreground
         focus:shadow sm:hidden"
       onClick={toggle}
-      aria-expanded={false}
+      aria-expanded={open}
       aria-label="Menu"
       aria-controls="mainNav"
     >
@@ -129,12 +135,12 @@ function HamburgerMenuCollapse({
   return (
     <div
       className={clsx(
-        `grid transition-[grid-template-rows,opacity] duration-200 ease-in-out
-        sm:grid-rows-[1fr] sm:opacity-100 sm:transition-none`,
+        `grid transition-[grid-template-rows,opacity,visibility] duration-200
+        ease-in-out sm:grid-rows-[1fr] sm:opacity-100 sm:transition-none`,
         open
           ? 'grid-rows-[1fr] opacity-100'
-          : `pointer-events-none grid-rows-[0fr] opacity-0
-            sm:pointer-events-auto`
+          : `pointer-events-none invisible grid-rows-[0fr] opacity-0
+            sm:pointer-events-auto sm:visible`
       )}
     >
       <div className="min-h-0 overflow-hidden sm:overflow-visible">
