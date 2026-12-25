@@ -105,6 +105,7 @@ Light mode and dark mode select colors from here.
   --highlight-primary: oklch(
     from var(--color-primary-100) calc(l + 0.01) calc(c * 0.5) h
   );
+  --text-primary: var(--color-primary-700);
 
   --bg-sprout-emphasis: var(--color-accent-sprout-500);
   --bg-sprout-muted: var(--color-accent-sprout-100);
@@ -114,6 +115,9 @@ Light mode and dark mode select colors from here.
   --highlight-sprout: oklch(
     from var(--color-accent-sprout-100) calc(l + 0.01) calc(c * 0.5) h
   );
+  --text-sprout: var(--color-accent-sprout-800);
+  --text-on-sprout: var(--color-gray-warm-900);
+  --text-on-sprout-muted: var(--color-accent-sprout-800);
 
   --bg-mustard-emphasis: var(--color-accent-mustard-500);
   --bg-mustard-muted: var(--color-accent-mustard-100);
@@ -165,6 +169,7 @@ Light mode and dark mode select colors from here.
   --border-primary-muted: var(--color-primary-300);
   --fg-primary: var(--color-primary-200);
   --highlight-primary: var(--color-primary-200);
+  --text-primary: var(--color-primary-300);
 
   --bg-sprout-emphasis: var(--color-accent-sprout-600);
   --bg-sprout-muted: var(--color-accent-sprout-200);
@@ -172,6 +177,9 @@ Light mode and dark mode select colors from here.
   --border-sprout-muted: var(--color-accent-sprout-300);
   --fg-sprout: var(--color-accent-sprout-200);
   --highlight-sprout: var(--color-accent-sprout-200);
+  --text-sprout: var(--color-accent-sprout-400);
+  --text-on-sprout: var(--color-gray-cool-900);
+  --text-on-sprout-muted: var(--color-accent-sprout-800);
 
   --bg-mustard-emphasis: var(--color-accent-mustard-600);
   --bg-mustard-muted: var(--color-accent-mustard-200);
@@ -224,6 +232,7 @@ Light mode and dark mode select colors from here.
   --color-border-primary-muted: var(--border-primary-muted);
   --color-fg-primary: var(--fg-primary);
   --color-highlight-primary: var(--highlight-primary);
+  --color-primary-text: var(--text-primary);
 
   --color-sprout-emphasis: var(--bg-sprout-emphasis);
   --color-sprout-muted: var(--bg-sprout-muted);
@@ -231,6 +240,9 @@ Light mode and dark mode select colors from here.
   --color-border-sprout-muted: var(--border-sprout-muted);
   --color-fg-sprout: var(--fg-sprout);
   --color-highlight-sprout: var(--highlight-sprout);
+  --color-sprout-text: var(--text-sprout);
+  --color-on-sprout: var(--text-on-sprout);
+  --color-on-sprout-muted: var(--text-on-sprout-muted);
 
   --color-mustard-emphasis: var(--bg-mustard-emphasis);
   --color-mustard-muted: var(--bg-mustard-muted);
