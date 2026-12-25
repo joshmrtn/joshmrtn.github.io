@@ -1,3 +1,5 @@
+import { LINKEDIN_URL } from '@/lib/links';
+
 export default function Page() {
   return (
     <main className="m-2 grow">
@@ -14,6 +16,31 @@ export default function Page() {
             site is under construction.
           </p>
         </div>
+        {/* form-relay redirects failed plain form posts to #form-error. */}
+        <div
+          id="form-error"
+          tabIndex={-1}
+          className="hidden rounded border border-red-400 bg-red-100 px-4 py-3
+            text-red-700 target:block"
+        >
+          <strong className="font-bold">Your message wasn't sent.</strong>
+          <p>
+            Something went wrong. Please try again, or{' '}
+            <a href={LINKEDIN_URL} className="underline">
+              message me on LinkedIn
+            </a>
+            .
+          </p>
+        </div>
+        <noscript>
+          <p>
+            The contact form needs JavaScript. Without it, you can{' '}
+            <a href={LINKEDIN_URL} className="underline">
+              message me on LinkedIn
+            </a>
+            .
+          </p>
+        </noscript>
         <form
           method="post"
           className="flex flex-col gap-3 rounded border border-gray-400 px-1
