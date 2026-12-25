@@ -77,12 +77,12 @@ export default function TopNav() {
                       px-2 align-middle text-lg transition-colors duration-500
                       ease-in-out sm:text-sm`,
                       pathname === link.href
-                        ? `text-primary-emphasis underline
+                        ? `text-primary-text underline
                           decoration-primary-emphasis decoration-solid
                           decoration-2 underline-offset-8 sm:rounded-b-none
                           sm:border-b-2 sm:border-primary-emphasis
                           sm:no-underline`
-                        : 'hover:text-sprout-emphasis'
+                        : 'hover:text-sprout-text'
                     )}
                     onClick={() => setOpen(false)}
                   >

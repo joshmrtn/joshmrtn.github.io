@@ -21,7 +21,7 @@ export default function Page() {
             development work.
           </p>
           <Link
-            className="group mr-auto px-2 py-2 text-xl text-sprout-emphasis
+            className="group mr-auto px-2 py-2 text-xl text-sprout-text
               text-shadow-shadow text-shadow-sm sm:py-5"
             href="/contact"
           >
@@ -164,7 +164,7 @@ export default function Page() {
           <h2 className="text-5xl tracking-tight text-foreground">
             Let's work together
           </h2>
-          <div className="mr-auto text-sprout-emphasis">
+          <div className="mr-auto text-sprout-text">
             Contact Me{' '}
             <span
               className="inline-block translate-x-1 transition-transform
