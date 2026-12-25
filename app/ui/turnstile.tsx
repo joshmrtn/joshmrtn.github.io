@@ -9,12 +9,20 @@ interface TurnstileApi {
     options: { sitekey: string; size: string; theme: string }
   ) => string | undefined;
   remove: (container: HTMLElement) => void;
+  reset: (container: HTMLElement) => void;
 }
 
 declare global {
   interface Window {
     turnstile?: TurnstileApi;
   }
+}
+
+/** Gets a new token for the widget in this form, because each works once. */
+export function resetTurnstile(form: HTMLFormElement) {
+  const container = form.querySelector<HTMLElement>('.cf-turnstile');
+  // Resetting throws if there's no widget, such as when Turnstile is blocked.
+  if (container?.hasChildNodes()) window.turnstile?.reset(container);
 }
 
 /**
