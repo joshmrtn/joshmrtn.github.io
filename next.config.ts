@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: isProd ? 'export' : undefined,
 
+  // Don't let `next dev` generate AGENTS.md in the repo root.
+  agentRules: false,
+
   // next-image-export-optimizer configuration:
   images: {
     loader: 'custom',
