@@ -11,6 +11,7 @@ export default function Footer() {
     { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
     { name: 'Projects', href: '/projects' },
+    { name: 'Privacy', href: '/privacy' },
   ];
   const externalLinks = [
     { name: 'GitHub', href: 'https://github.com/joshmrtn' },
@@ -29,7 +30,7 @@ export default function Footer() {
         className="h-px self-stretch bg-border-muted"
       ></div>
       <div className="flex flex-col flex-wrap gap-5 md:flex-row md:gap-20">
-        <div className="mt-1 flex flex-row gap-3 md:flex-col">
+        <div className="mt-1 flex flex-row flex-wrap gap-3 md:flex-col">
           {internalLinks.map((link) => {
             return (
               <Link

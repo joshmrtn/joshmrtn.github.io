@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useRef, useState, type SubmitEvent } from 'react';
 import Turnstile, { resetTurnstile } from '@/app/ui/turnstile';
 import { contactForm, contactFormEnabled } from '@/lib/contact-form';
@@ -174,6 +175,9 @@ export default function ContactForm() {
               </p>
             )}
           </div>
+          <Link href="/privacy" className="mr-auto underline">
+            See how I handle your information
+          </Link>
           {/* aria-disabled, because disabling the button would lose focus. */}
           <button
             type="submit"
