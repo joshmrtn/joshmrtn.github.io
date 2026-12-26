@@ -18,6 +18,13 @@ export default function Page() {
               The contact form isn't working yet, so it's turned off for now.
               This site is under construction.
             </p>
+            <p>
+              For now, you can{' '}
+              <a href={LINKEDIN_URL} className="underline">
+                contact me on LinkedIn
+              </a>
+              .
+            </p>
           </div>
         )}
         <noscript>
