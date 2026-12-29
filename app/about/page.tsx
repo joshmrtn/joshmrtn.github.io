@@ -25,7 +25,7 @@ export default function Page() {
               text-shadow-shadow text-shadow-sm sm:py-5"
             href="/contact"
           >
-            Lets get in touch{' '}
+            Let's get in touch{' '}
             <span
               className="inline-block translate-x-1 transition-transform
                 duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)]
@@ -89,7 +89,7 @@ export default function Page() {
           <h2 className="mb-4 text-2xl">How I work</h2>
           <div className="flex flex-col gap-4 text-base/8">
             <p>
-              I build it and it's yours. No lock in, and I can't run away with
+              I build it and it's yours. No lock-in, and I can't run away with
               the keys because the access remains yours. You delegate access to
               me and I build and configure your site.
             </p>
@@ -97,15 +97,15 @@ export default function Page() {
               I write a handoff document as I work, so you'll always have the
               information you need to access your site and external tools.
             </p>
-            {/* TODO: I mention CRM here but I'll need to define it for non-nerds. Maybe a hover tooltip?*/}
+            {/* TODO: I mention CMS here but I'll need to define it for non-nerds. Maybe a hover tooltip?*/}
             <p>
-              I'll set up a CRM so you can change your site's content whenever
+              I'll set up a CMS so you can change your site's content whenever
               you want. No need to call me in six months when your pricing
               changes - an easy-to-use system lets you make changes yourself.
             </p>
             <p>
               We'll discuss roles and responsibilities before anything gets
-              built or any money changes hands so there's no surprises halfway
+              built or any money changes hands so there are no surprises halfway
               through.
             </p>
           </div>
