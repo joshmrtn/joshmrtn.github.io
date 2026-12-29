@@ -16,7 +16,7 @@ const firaCode = Fira_Code({
 });
 
 export const metadata: Metadata = {
-  title: 'Josh Martin',
+  title: { template: '%s | Josh Martin', default: 'Josh Martin' },
   description: "Josh Martin's personal website.",
 };
 

@@ -1,6 +1,11 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import OptimizedImage from '../ui/optimized-image';
 import selfPortrait from './self-portrait.jpg';
+
+export const metadata: Metadata = {
+  title: 'About',
+};
 
 export default function Page() {
   return (

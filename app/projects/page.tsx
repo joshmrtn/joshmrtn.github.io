@@ -1,5 +1,10 @@
+import type { Metadata } from 'next';
 import { getAllProjects } from '@/lib/projects';
 import ProjectCards from '@/app/ui/project-cards';
+
+export const metadata: Metadata = {
+  title: 'Projects',
+};
 
 export default async function Page() {
   const projects = await getAllProjects();

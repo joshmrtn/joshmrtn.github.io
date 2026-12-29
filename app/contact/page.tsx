@@ -1,6 +1,11 @@
+import type { Metadata } from 'next';
 import ContactForm from '@/app/contact/contact-form';
 import { contactFormEnabled } from '@/lib/contact-form';
 import { LINKEDIN_URL } from '@/lib/links';
+
+export const metadata: Metadata = {
+  title: 'Contact',
+};
 
 export default function Page() {
   return (
