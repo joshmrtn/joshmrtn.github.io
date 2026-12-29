@@ -101,7 +101,7 @@ export default function ContactForm() {
         className="flex flex-col gap-3 rounded border border-gray-400 px-1 py-3
           shadow-md inset-shadow-sm shadow-gray-500 inset-shadow-indigo-500"
       >
-        <h2>Lets get in touch</h2>
+        <h2>Let's get in touch</h2>
         {/* Disabled until the form has somewhere to send to. */}
         <fieldset
           disabled={!contactFormEnabled}

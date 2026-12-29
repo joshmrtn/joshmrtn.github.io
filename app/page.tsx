@@ -36,7 +36,7 @@ function Hero() {
             text-shadow-shadow text-shadow-sm sm:py-5"
           href="/contact"
         >
-          Lets get started{' '}
+          Let's get started{' '}
           <span
             className="inline-block translate-x-1 transition-transform
               duration-500 ease-[cubic-bezier(.47,-0.62,.54,1.54)]

@@ -81,7 +81,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="mt-5 text-xs text-fg-neutral">
-        &copy; 2026 Josh Martin. All rights reserved
+        &copy; 2026 Josh Martin. All rights reserved.
       </p>
     </footer>
   );
