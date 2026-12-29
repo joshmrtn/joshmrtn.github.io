@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { LINKEDIN_URL } from '@/lib/links';
 
 export const metadata: Metadata = {
-  title: 'Privacy policy | Josh Martin',
+  title: 'Privacy policy',
   description: 'What this site collects, why, and how long it is kept.',
 };
 
