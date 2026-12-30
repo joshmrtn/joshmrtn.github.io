@@ -95,6 +95,7 @@ export default function ContactForm() {
       )}
       <form
         ref={formRef}
+        id="contact-form"
         method="post"
         action={contactForm.endpoint}
         onSubmit={handleSubmit}
