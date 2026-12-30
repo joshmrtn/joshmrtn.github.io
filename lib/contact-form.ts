@@ -15,9 +15,5 @@ const local: ContactFormService = {
   turnstileSiteKey: '1x00000000000000000000AA',
 };
 
-const isDev = process.env.NODE_ENV === 'development';
-
-export const contactForm = isDev ? local : live;
-
-/** Off on the live site until form-relay can deliver messages. */
-export const contactFormEnabled = isDev;
+export const contactForm =
+  process.env.NODE_ENV === 'development' ? local : live;
