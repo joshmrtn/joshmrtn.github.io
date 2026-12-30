@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState, type SubmitEvent } from 'react';
 import Turnstile, { resetTurnstile } from '@/app/ui/turnstile';
-import { contactForm, contactFormEnabled } from '@/lib/contact-form';
+import { contactForm } from '@/lib/contact-form';
 import { LINKEDIN_URL } from '@/lib/links';
 import {
   LIMITS,
@@ -96,17 +96,13 @@ export default function ContactForm() {
       <form
         ref={formRef}
         method="post"
-        action={contactFormEnabled ? contactForm.endpoint : undefined}
+        action={contactForm.endpoint}
         onSubmit={handleSubmit}
         className="flex flex-col gap-3 rounded border border-gray-400 px-1 py-3
           shadow-md inset-shadow-sm shadow-gray-500 inset-shadow-indigo-500"
       >
         <h2>Let's get in touch</h2>
-        {/* Disabled until the form has somewhere to send to. */}
-        <fieldset
-          disabled={!contactFormEnabled}
-          className="flex flex-col gap-3"
-        >
+        <div className="flex flex-col gap-3">
           <div className="flex flex-col gap-1">
             <label htmlFor="name">Name</label>
             <input
@@ -160,9 +156,7 @@ export default function ContactForm() {
               autoComplete="off"
             />
           </div>
-          {contactFormEnabled && (
-            <Turnstile siteKey={contactForm.turnstileSiteKey} />
-          )}
+          <Turnstile siteKey={contactForm.turnstileSiteKey} />
           {/* Always in the page, so screen readers announce what's added. */}
           <div role="alert">
             {status.kind === 'failed' && (
@@ -188,7 +182,7 @@ export default function ContactForm() {
           >
             {status.kind === 'sending' ? 'Sending…' : 'Send Message'}
           </button>
-        </fieldset>
+        </div>
       </form>
     </>
   );
