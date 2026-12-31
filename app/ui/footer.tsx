@@ -10,7 +10,6 @@ export default function Footer() {
   const internalLinks = [
     { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Projects', href: '/projects' },
     { name: 'Privacy', href: '/privacy' },
   ];
   const externalLinks = [
