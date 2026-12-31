@@ -1,5 +1,3 @@
-import portrait from './portrait.png';
-import OptimizedImage from '@/app/ui/optimized-image';
 import Link from 'next/link';
 
 export default function Home() {
@@ -14,13 +12,13 @@ export default function Home() {
   );
 }
 
-/** Introduction, short blurb, portrait, and a call to action */
+/** Introduction, short blurb, and a call to action */
 function Hero() {
   return (
     <div
       className="surface-raised mx-auto flex max-w-4xl flex-col gap-5 rounded
         bg-background px-1 py-8 text-foreground shadow-md inset-shadow-sm
-        shadow-shadow inset-shadow-highlight sm:flex-row"
+        shadow-shadow inset-shadow-highlight"
     >
       <div className="flex flex-col gap-4 px-2 py-2">
         <h1 className="mb-4 text-6xl tracking-tight text-balance">
@@ -53,9 +51,6 @@ function Hero() {
               group-hover:scale-x-110 group-hover:opacity-100"
           ></div>
         </Link>
-      </div>
-      <div>
-        <OptimizedImage src={portrait} alt="Josh Martin"></OptimizedImage>
       </div>
     </div>
   );

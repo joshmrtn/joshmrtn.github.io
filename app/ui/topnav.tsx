@@ -12,7 +12,6 @@ export default function TopNav() {
     // { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Projects', href: '/projects' },
   ];
 
   const pathname = usePathname();
