@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { LINKEDIN_URL } from '@/lib/links';
+import { CONTACT_EMAIL } from '@/lib/links';
 
 export const metadata: Metadata = {
   title: 'Privacy policy',
@@ -18,7 +18,7 @@ export default function Page() {
           <header className="flex flex-col gap-4">
             <h1 className="text-4xl tracking-tight">Privacy policy</h1>
             <p>
-              Last updated: <time dateTime="2026-12-26">December 26, 2026</time>
+              Last updated: <time dateTime="2026-12-30">December 30, 2026</time>
             </p>
             <p>
               I collect as little as I can. This site doesn't currently use ads
@@ -32,6 +32,10 @@ export default function Page() {
               use them to read your message and reply. The form goes through a
               small service I run on Cloudflare, which passes your message to my
               email inbox at Gmail. The service doesn't keep a copy.
+            </p>
+            <p>
+              If you email me directly, Cloudflare forwards your message to the
+              same inbox.
             </p>
           </Section>
 
@@ -78,9 +82,12 @@ export default function Page() {
           <Section title="Your choices">
             <p>
               You can ask what I have about you, or ask me to correct or delete
-              it. I'll do that unless I'm required to keep it. For now, the best
-              way to reach me is{' '}
-              <ExternalLink href={LINKEDIN_URL}>LinkedIn</ExternalLink>.
+              it. I'll do that unless I'm required to keep it. The best way to
+              reach me is{' '}
+              <ExternalLink href={`mailto:${CONTACT_EMAIL}`}>
+                {CONTACT_EMAIL}
+              </ExternalLink>
+              .
             </p>
           </Section>
 
