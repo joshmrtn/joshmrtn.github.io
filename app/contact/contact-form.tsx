@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState, type SubmitEvent } from 'react';
 import Turnstile, { resetTurnstile } from '@/app/ui/turnstile';
 import { contactForm } from '@/lib/contact-form';
-import { LINKEDIN_URL } from '@/lib/links';
+import { CONTACT_EMAIL } from '@/lib/links';
 import {
   LIMITS,
   sendContact,
@@ -89,7 +89,8 @@ export default function ContactForm() {
         >
           <strong className="font-bold">Your message wasn't sent.</strong>
           <p>
-            Something went wrong. Please try again, or <LinkedInLink />.
+            Something went wrong. Please try again, or email me at <EmailLink />
+            .
           </p>
         </div>
       )}
@@ -165,8 +166,8 @@ export default function ContactForm() {
                 className="rounded border border-red-400 bg-red-100 px-4 py-3
                   text-red-700"
               >
-                {FAILURE_MESSAGES[status.error] ?? UNKNOWN_FAILURE} You can also{' '}
-                <LinkedInLink />.
+                {FAILURE_MESSAGES[status.error] ?? UNKNOWN_FAILURE} You can also
+                email me at <EmailLink />.
               </p>
             )}
           </div>
@@ -185,6 +186,10 @@ export default function ContactForm() {
           </button>
         </div>
       </form>
+      {/* The contact page hides this along with the form without JavaScript. */}
+      <p id="email-option">
+        Prefer email? Write to me at <EmailLink />.
+      </p>
     </>
   );
 }
@@ -209,10 +214,10 @@ function FieldError({ field, errors }: { field: Field; errors: FieldErrors }) {
   );
 }
 
-function LinkedInLink() {
+function EmailLink() {
   return (
-    <a href={LINKEDIN_URL} className="underline">
-      message me on LinkedIn
+    <a href={`mailto:${CONTACT_EMAIL}`} className="underline">
+      {CONTACT_EMAIL}
     </a>
   );
 }
