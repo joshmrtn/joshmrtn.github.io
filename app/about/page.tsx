@@ -116,9 +116,8 @@ export default function Page() {
       </FunFactGrid>
       {/* Add another contact link at the end that can't be missed */}
       <div
-        className="surface w-100% flex bg-background p-3 text-foreground
-          shadow-md inset-shadow-sm shadow-shadow inset-shadow-highlight
-          sm:p-10"
+        className="surface flex bg-background p-3 text-foreground shadow-md
+          inset-shadow-sm shadow-shadow inset-shadow-highlight sm:p-10"
       >
         <Link
           className="surface-raised group mx-auto flex flex-col gap-5 rounded-md
@@ -165,12 +164,12 @@ function FunFactCard({
 }) {
   return (
     <article
-      className="surface-raised color-foreground aspect-video rounded
-        bg-background p-2 shadow-md inset-shadow-sm shadow-shadow
+      className="surface-raised aspect-video rounded bg-background p-2
+        text-foreground shadow-md inset-shadow-sm shadow-shadow
         inset-shadow-highlight sm:aspect-square sm:rounded-lg sm:p-6"
     >
       <h3 className="mb-6 text-3xl tracking-tight">{title}</h3>
-      <div className="text-balanc flex flex-col gap-2 text-xl/8">
+      <div className="flex flex-col gap-2 text-xl/8 text-balance">
         {children}
       </div>
     </article>

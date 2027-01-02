@@ -20,7 +20,7 @@ export default function ThemeChanger() {
   const mounted = useIsMounted();
 
   const iconClassname =
-    'h-5 w-5 active:translate-y-0.1 active:scale-95 hover:scale-105 transition-all duration-200 ease-in-out';
+    'h-5 w-5 active:translate-y-px active:scale-95 hover:scale-105 transition-all duration-200 ease-in-out';
   const buttonClassName = 'h-5 w-5 flex items-center justify-center';
 
   // Define the icons - system, dark, light
