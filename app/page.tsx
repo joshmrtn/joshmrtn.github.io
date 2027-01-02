@@ -103,7 +103,7 @@ function AboutTeaser() {
 function BottomCallToAction() {
   return (
     <div
-      className="surface w-100% flex bg-background p-3 text-foreground shadow-md
+      className="surface flex bg-background p-3 text-foreground shadow-md
         inset-shadow-sm shadow-shadow inset-shadow-highlight sm:p-10"
     >
       <Link

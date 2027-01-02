@@ -58,8 +58,8 @@ export default function ProjectCard({ project }: { project: Project }) {
       ) : null}
       {project.liveUrl || project.repoUrl ? (
         <div
-          className="cols-auto grid items-center justify-evenly
-            justify-items-center-safe gap-7"
+          className="grid items-center justify-evenly justify-items-center-safe
+            gap-7"
         >
           {project.liveUrl ? (
             <PillButton href={project.liveUrl} text="Live Demo"></PillButton>
